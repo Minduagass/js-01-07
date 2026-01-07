@@ -17,7 +17,9 @@ const loadCryptos = async () => {
     if (coin.current_price > 100) card.classList.add("gold");
     else card.classList.add("silver");
 
-    card.addEventListener("click", () => console.log(coin.name));
+    card.addEventListener("click", () =>
+      console.log(coin.name, coin.current_price)
+    );
 
     cryptoWrapper.append(card);
   });
