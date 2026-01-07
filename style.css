@@ -1,0 +1,26 @@
+#crypto-wrapper {
+  font-weight: 600;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 20px;
+}
+
+.card {
+  /* display: flex;
+  flex-direction: column; */
+  padding: 10px 20px;
+  border: 2px solid gray;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 150px;
+  text-align: center;
+}
+
+.gold {
+  border-color: gold;
+}
+
+.silver {
+  border-color: silver;
+}
